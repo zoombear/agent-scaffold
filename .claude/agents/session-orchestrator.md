@@ -1,6 +1,7 @@
 ---
 name: session-orchestrator
-description: Use this agent when starting a complex session, before orchestrating
+description: >-
+  Use this agent when starting a complex session, before orchestrating
   multi-agent workflows, or when you want a prompt/token efficiency review.
   Examples: "review my approach before I start", "is this a good use of subagents?",
   "what model should I use for X?", "help me plan this session efficiently"
